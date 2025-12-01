@@ -1,0 +1,98 @@
+/* Genel Stil ve Font Ayarları */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+}
+
+/* Ana Kutu (Quiz Container) */
+.quiz-container {
+    width: 100%;
+    max-width: 450px; 
+    background-color: #ffffff; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    border-radius: 12px;
+    overflow: hidden; 
+}
+
+/* Başlık Alanı Stilleri */
+header {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+#quiz-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+#progress {
+    font-size: 0.9em;
+    color: #999;
+}
+
+/* Quiz İçerik Kutusu */
+.quiz-box {
+    padding: 30px;
+    text-align: center;
+}
+
+.question-type {
+    color: #6a6a6a;
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+#question-text {
+    font-size: 2.5em;
+    font-weight: 800;
+    color: #2c3e50;
+    margin: 10px 0 40px 0;
+}
+
+/* Seçenekler Butonları */
+.options-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.option-btn {
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    color: #333;
+    padding: 15px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1em;
+    font-weight: 500;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.option-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.option-btn.correct {
+    background-color: #e6ffe6; 
+    border-color: #4CAF50; 
+}
+
+.option-btn.incorrect {
+    background-color: #ffe6e6;
+    border-color: #f44336;
+}
